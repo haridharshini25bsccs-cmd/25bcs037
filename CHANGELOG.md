@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b776ff7] - 2026-12-31 14:54:39 IST
+
+- **Progression**: `a407a77` --> `b0ccd1c` --> `b776ff7`
+- **Old Commit Hash**: `a407a77`
+- **New Commit Hash**: `b776ff7`
+- **Timestamp (IST)**: `2026-12-31 14:54:39 IST`
+- **Commit Message**: `add vehicle`
+
+### Progression Summary
+Added `Source-Code/lib/screens/add_vehicle_screen.dart` with the `NewVehicleData` model and responsive Material 3 form.
+Included fields and validation for car brand, car model, manufacturing year (1900 to next year), and registration number (uppercased).
+Reused `ResponsiveContainer` inside a centered card with a confirmation `SnackBar`, optional `onAddVehicle` callback, and `Navigator.pop` return value.
+
+### Keylogger Report
+The session log `setup/keylogger/Windows/logs/2026-12-31__14-43-40.log` was updated with the latest activity in this session.
+It aligns with the staged request to allow users to add car model, brand, year, and registration number.
+Both `add_vehicle_screen.dart` and the updated session log were committed together as `b776ff7`.
+
+---
+
 ## [a407a77] - 2026-12-31 14:51:42 IST
 
 - **Progression**: `cf54ee2` --> `59bfb07` --> `a407a77`
