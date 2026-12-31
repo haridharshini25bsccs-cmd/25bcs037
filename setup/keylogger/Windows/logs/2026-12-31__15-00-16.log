@@ -27,3 +27,5 @@ gir[BACKSPACE]t_add_.
 git_add_.
 /commit[RSHIFT]'profile_management[RSHIFT]'
 git_add_.
+/commit[RSHIFT]'admin_dashboard[RSHIFT]'
+git_add_.
