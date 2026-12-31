@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [da96175] - 2026-12-31 15:39:08 IST
+
+- **Progression**: `bea4c1a` --> `b0f4e77` --> `da96175`
+- **Old Commit Hash**: `bea4c1a`
+- **New Commit Hash**: `da96175`
+- **Timestamp (IST)**: `2026-12-31 15:39:08 IST`
+- **Commit Message**: `admin dashboard`
+
+### Progression Summary
+Added `Source-Code/lib/screens/admin_dashboard_screen.dart` for managing users, bookings, and service centers.
+Included a responsive `MetricCard` row with live counts for active users, open bookings, and open service centers.
+Added a `SegmentedButton` to switch sections with inline controls to toggle user status, update booking status, and toggle center availability.
+
+### Keylogger Report
+The session log `setup/keylogger/Windows/logs/2026-12-31__15-00-16.log` was updated with the latest activity in this session.
+It aligns with the staged request to manage users, bookings, and service centers.
+Both `admin_dashboard_screen.dart` and the updated session log were committed together as `da96175`.
+
+---
+
 ## [bea4c1a] - 2026-12-31 15:37:21 IST
 
 - **Progression**: `208ff0c` --> `76af2ca` --> `bea4c1a`
