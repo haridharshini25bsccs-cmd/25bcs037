@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [28ab5be] - 2026-12-31 15:00:50 IST
+
+- **Progression**: `ce93da7` --> `39abf29` --> `28ab5be`
+- **Old Commit Hash**: `ce93da7`
+- **New Commit Hash**: `28ab5be`
+- **Timestamp (IST)**: `2026-12-31 15:00:50 IST`
+- **Commit Message**: `service categories`
+
+### Progression Summary
+Added `Source-Code/lib/screens/service_options_screen.dart` with the `ServiceOption` model and responsive card grid.
+Displayed Washing, Repair, Servicing, and Oil Change packages with icons, pricing, estimated duration, and included highlights.
+Wired each card's Book button to navigate directly to `BookServiceScreen` (or invoke an optional `onSelectService` callback).
+
+### Keylogger Report
+The session logs `setup/keylogger/Windows/logs/2026-12-31__14-43-40.log` and `setup/keylogger/Windows/logs/2026-12-31__15-00-16.log` record the latest session activity.
+They align with the staged request to display washing, repair, servicing, and oil change options.
+All three staged files (`service_options_screen.dart` and the two session logs) were committed together as `28ab5be`.
+
+---
+
 ## [ce93da7] - 2026-12-31 14:58:42 IST
 
 - **Progression**: `f8a85ad` --> `df26df1` --> `ce93da7`
