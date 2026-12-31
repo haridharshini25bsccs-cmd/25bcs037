@@ -25,3 +25,5 @@ git_add_.
 gir[BACKSPACE]t_add_.
 /commit[RSHIFT]'search_option[RSHIFT]'
 git_add_.
+/commit[RSHIFT]'profile_management[RSHIFT]'
+git_add_.
