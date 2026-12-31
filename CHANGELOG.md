@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [f8a85ad] - 2026-12-31 14:57:03 IST
+
+- **Progression**: `b776ff7` --> `a44d5c2` --> `f8a85ad`
+- **Old Commit Hash**: `b776ff7`
+- **New Commit Hash**: `f8a85ad`
+- **Timestamp (IST)**: `2026-12-31 14:57:03 IST`
+- **Commit Message**: `vehicle profile`
+
+### Progression Summary
+Added `Source-Code/lib/screens/vehicle_profile_screen.dart` with the `CompleteVehicleProfile` model and unified profile layout.
+Displayed a gradient header banner and responsive `MetricCard` row for odometer, fuel type, transmission, and next service due date.
+Grouped registration, VIN/chassis, engine number, owner details, and insurance/PUC compliance dates into clean `_DetailCard` sections.
+Reused `ResponsiveContainer`, `SectionHeader`, and `MetricCard` to stay consistent with the Material 3 design system.
+
+### Keylogger Report
+The session log `setup/keylogger/Windows/logs/2026-12-31__14-43-40.log` was updated with the latest activity in this session.
+It aligns with the staged request to show complete vehicle information in one place.
+Both `vehicle_profile_screen.dart` and the updated session log were committed together as `f8a85ad`.
+
+---
+
 ## [b776ff7] - 2026-12-31 14:54:39 IST
 
 - **Progression**: `a407a77` --> `b0ccd1c` --> `b776ff7`
