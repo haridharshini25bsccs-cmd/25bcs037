@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [cbb4cd9] - 2026-12-31 11:42:33 IST
+
+- **Progression**: `e580441` --> `cbb4cd9`
+- **Old Commit Hash**: `e580441`
+- **New Commit Hash**: `cbb4cd9`
+- **Timestamp (IST)**: `2026-12-31 11:42:33 IST`
+- **Commit Message**: `project overiview`
+
+### Progression Summary
+Added the `CalculationRecord` data model, `RoofMaterial` presets, and local `HistoryService` using `shared_preferences`.
+Created reusable responsive UI components in `Source-Code/lib/widgets/` (`ResponsiveContainer`, `MetricCard`, `SectionHeader`, and `EmptyState`).
+Updated `Source-Code/lib/app.dart` with adaptive navigation (`NavigationBar` on mobile, `NavigationRail` on tablet/desktop) and a light/dark theme toggle.
+Implemented the full Dashboard, Calculator, History, and Guide screens for the RainWater Planner app.
+
+### Keylogger Report
+The latest log file `setup/keylogger/Windows/logs/2026-12-31__11-39-10.log` (918 bytes, 3 lines) was created during this session.
+It corresponds to the staged request to build a modern responsive web application and trigger the commit workflow.
+All 11 application source files under `Source-Code/lib/` plus the session log were committed together as `cbb4cd9`.
+
+---
+
 ## [a2b4a70] - 2026-12-10 23:51:22 IST
 
 - **Progression**: `a46535e` --> `57bde24` --> `a2b4a70`
