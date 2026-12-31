@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a407a77] - 2026-12-31 14:51:42 IST
+
+- **Progression**: `cf54ee2` --> `59bfb07` --> `a407a77`
+- **Old Commit Hash**: `cf54ee2`
+- **New Commit Hash**: `a407a77`
+- **Timestamp (IST)**: `2026-12-31 14:51:42 IST`
+- **Commit Message**: `user dashboard`
+
+### Progression Summary
+Added `Source-Code/lib/screens/vehicle_overview_screen.dart` with immutable `VehicleInfo`, `ServiceItem`, and `AppointmentItem` models.
+Displayed vehicle details with a profile card and responsive `MetricCard` row for odometer reading, next service due, and appointment count.
+Rendered available maintenance services in a responsive grid and upcoming appointments as clean list cards with status chips.
+Reused `ResponsiveContainer`, `SectionHeader`, and `MetricCard` to match the existing Material 3 design system.
+
+### Keylogger Report
+The session log `setup/keylogger/Windows/logs/2026-12-31__14-43-40.log` was updated with the latest activity in this session.
+It aligns with the staged request to display vehicle details, services, and upcoming appointments.
+Both `vehicle_overview_screen.dart` and the updated session log were committed together as `a407a77`.
+
+---
+
 ## [cf54ee2] - 2026-12-31 14:48:33 IST
 
 - **Progression**: `6dd07b2` --> `ff48846` --> `cf54ee2`
