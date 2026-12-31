@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [cb950e8] - 2026-12-31 15:11:07 IST
+
+- **Progression**: `53a0969` --> `b8f817b` --> `cb950e8`
+- **Old Commit Hash**: `53a0969`
+- **New Commit Hash**: `cb950e8`
+- **Timestamp (IST)**: `2026-12-31 15:11:07 IST`
+- **Commit Message**: `service history`
+
+### Progression Summary
+Added `Source-Code/lib/screens/service_history_screen.dart` with the `PastServiceRecord` model and summary metrics.
+Displayed completed service count and total spent using the reusable `MetricCard` component.
+Rendered past service cards showing service title, exact date, odometer reading, cost, summary notes, and service center.
+
+### Keylogger Report
+The session log `setup/keylogger/Windows/logs/2026-12-31__15-00-16.log` was updated with the latest activity in this session.
+It aligns with the staged request to show previous vehicle services and their dates.
+Both `service_history_screen.dart` and the updated session log were committed together as `cb950e8`.
+
+---
+
 ## [53a0969] - 2026-12-31 15:09:00 IST
 
 - **Progression**: `4bfa599` --> `1e50d6f` --> `53a0969`
