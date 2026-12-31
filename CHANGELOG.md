@@ -4,6 +4,27 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [cf54ee2] - 2026-12-31 14:48:33 IST
+
+- **Progression**: `6dd07b2` --> `ff48846` --> `cf54ee2`
+- **Old Commit Hash**: `6dd07b2`
+- **New Commit Hash**: `cf54ee2`
+- **Timestamp (IST)**: `2026-12-31 14:48:33 IST`
+- **Commit Message**: `user login`
+
+### Progression Summary
+Added `Source-Code/lib/screens/login_screen.dart` with a responsive Material 3 sign-in form.
+Included email format validation, password masking with visibility toggle, `AutofillGroup` hints, and `enableSuggestions: false` / `autocorrect: false`.
+Added client-side safeguards including generic error messaging and temporary lockout after 5 failed attempts, plus an optional `onAuthenticate` hook.
+Linked the screen directly to `RegisterScreen` so users can switch between sign-in and account creation.
+
+### Keylogger Report
+The session logs `setup/keylogger/Windows/logs/2026-12-31__11-39-10.log` and `setup/keylogger/Windows/logs/2026-12-31__14-43-40.log` capture the latest session activity.
+They align with the request to create a secure login page with email and password fields and commit the progression.
+All three staged files (`login_screen.dart` and the two session logs) were committed together as `cf54ee2`.
+
+---
+
 ## [6dd07b2] - 2026-12-31 11:57:34 IST
 
 - **Progression**: `cbb4cd9` --> `c4c5fca` --> `6dd07b2`
