@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [e0728b2] - 2026-12-31 15:12:55 IST
+
+- **Progression**: `cb950e8` --> `cd65919` --> `e0728b2`
+- **Old Commit Hash**: `cb950e8`
+- **New Commit Hash**: `e0728b2`
+- **Timestamp (IST)**: `2026-12-31 15:12:55 IST`
+- **Commit Message**: `price estimation`
+
+### Progression Summary
+Added `Source-Code/lib/screens/cost_estimator_screen.dart` with the `EstimableService` model and multi-select checkbox list.
+Calculated itemized prices, subtotal, 18% GST, and total estimated cost in a live responsive summary card.
+Added Clear and Proceed to Booking actions navigating directly to `BookServiceScreen`.
+
+### Keylogger Report
+The session log `setup/keylogger/Windows/logs/2026-12-31__15-00-16.log` was updated with the latest activity in this session.
+It aligns with the staged request to display estimated costs for selected services.
+Both `cost_estimator_screen.dart` and the updated session log were committed together as `e0728b2`.
+
+---
+
 ## [cb950e8] - 2026-12-31 15:11:07 IST
 
 - **Progression**: `53a0969` --> `b8f817b` --> `cb950e8`
