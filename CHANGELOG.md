@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [c1d8a0d] - 2026-12-31 15:16:42 IST
+
+- **Progression**: `16f40fb` --> `d35dd12` --> `c1d8a0d`
+- **Old Commit Hash**: `16f40fb`
+- **New Commit Hash**: `c1d8a0d`
+- **Timestamp (IST)**: `2026-12-31 15:16:42 IST`
+- **Commit Message**: `mechanic details`
+
+### Progression Summary
+Added `Source-Code/lib/screens/mechanics_screen.dart` with the `MechanicProfile` model and responsive card grid.
+Displayed mechanic names, specialties, years of experience, ratings, availability badges, and next available slots.
+Added `All` / `Available Now` filter chips with `EmptyState` and quick-booking buttons opening `BookServiceScreen`.
+
+### Keylogger Report
+The session log `setup/keylogger/Windows/logs/2026-12-31__15-00-16.log` was updated with the latest activity in this session.
+It aligns with the staged request to display mechanic names, experience, and availability.
+Both `mechanics_screen.dart` and the updated session log were committed together as `c1d8a0d`.
+
+---
+
 ## [16f40fb] - 2026-12-31 15:14:32 IST
 
 - **Progression**: `e0728b2` --> `a1e18eb` --> `16f40fb`
