@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d7bef14] - 2026-12-31 15:05:04 IST
+
+- **Progression**: `6ebc474` --> `6fb945d` --> `d7bef14`
+- **Old Commit Hash**: `6ebc474`
+- **New Commit Hash**: `d7bef14`
+- **Timestamp (IST)**: `2026-12-31 15:05:04 IST`
+- **Commit Message**: `appointment scheduling`
+
+### Progression Summary
+Added `Source-Code/lib/screens/appointment_scheduler_screen.dart` with the `ScheduledSlot` model and responsive layout.
+Included an inline `CalendarDatePicker` for choosing service dates up to 90 days ahead.
+Added grouped Morning, Afternoon, and Evening time slot `ChoiceChip` selectors with a live date/time preview and confirmation `SnackBar`.
+
+### Keylogger Report
+The session log `setup/keylogger/Windows/logs/2026-12-31__15-00-16.log` was updated with the latest activity in this session.
+It aligns with the staged request to allow users to select service dates and times.
+Both `appointment_scheduler_screen.dart` and the updated session log were committed together as `d7bef14`.
+
+---
+
 ## [6ebc474] - 2026-12-31 15:02:38 IST
 
 - **Progression**: `28ab5be` --> `bae351b` --> `6ebc474`
