@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [7595816] - 2026-12-31 15:41:11 IST
+
+- **Progression**: `da96175` --> `924e579` --> `7595816`
+- **Old Commit Hash**: `da96175`
+- **New Commit Hash**: `7595816`
+- **Timestamp (IST)**: `2026-12-31 15:41:11 IST`
+- **Commit Message**: `booking management`
+
+### Progression Summary
+Added `Source-Code/lib/screens/manage_bookings_screen.dart` with the `AdminBooking` model for viewing and updating bookings.
+Included live search and status filter chips (`All`, `Pending`, `Confirmed`, `In Progress`, `Completed`, `Cancelled`) with `EmptyState`.
+Added an Update bottom sheet allowing admins to change booking status and assigned mechanic with a confirmation `SnackBar`.
+
+### Keylogger Report
+The session log `setup/keylogger/Windows/logs/2026-12-31__15-00-16.log` was updated with the latest activity in this session.
+It aligns with the staged request to allow admins to view and update bookings.
+Both `manage_bookings_screen.dart` and the updated session log were committed together as `7595816`.
+
+---
+
 ## [da96175] - 2026-12-31 15:39:08 IST
 
 - **Progression**: `bea4c1a` --> `b0f4e77` --> `da96175`
